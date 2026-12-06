@@ -26,7 +26,7 @@
     </parent>
 
     <artifactId>dd-transfer-to-vault-api</artifactId>
-    <version>0.1.4-SNAPSHOT</version>
+    <version>5.0.0-SNAPSHOT</version>
 
     <name>DD Transfer To Vault API</name>
     <description>Service for transferring dataset version exports to the DANS Data Vault</description>
